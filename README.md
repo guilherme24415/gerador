@@ -1,1 +1,1 @@
-# gerador
+# senhas
